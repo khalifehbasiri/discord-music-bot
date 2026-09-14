@@ -1,0 +1,9 @@
+*
+!README.md
+!CONTENTS.md
+!.gitignore
+!src/
+!src/**
+
+**/__pycache__/
+**/*.pyc
