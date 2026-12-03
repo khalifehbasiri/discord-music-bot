@@ -1,9 +1,18 @@
-*
-!README.md
-!CONTENTS.md
-!.gitignore
-!src/
-!src/**
+__pycache__/
+*.py[cod]
+*$py.class
 
-**/__pycache__/
-**/*.pyc
+.venv/
+venv/
+.env
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
