@@ -8,6 +8,21 @@ A small, queue-based Discord music bot built with
 plain-text searches, then streams audio through FFmpeg into a Discord voice
 channel.
 
+## Supported links and searches
+
+The bot is primarily designed for YouTube. The `!play` command accepts:
+
+- A direct YouTube video link, including shortened `youtu.be` links
+- A YouTube playlist link, which adds its playable entries to the server queue
+- A plain-text search such as `!play lo-fi study music`; the top YouTube search
+  result is queued
+- Other media URLs recognized by yt-dlp, when the source provides a compatible
+  audio stream
+
+Support for non-YouTube sites is best effort because those sites can change
+without notice. Private, age-restricted, region-restricted, DRM-protected, or
+otherwise inaccessible media may not play.
+
 ## Features
 
 - Separate playback queues for each Discord server
@@ -23,7 +38,7 @@ channel.
 | Command | Alias | Description |
 | --- | --- | --- |
 | `!join` | — | Join your current voice channel |
-| `!play <search or URL>` | `!p` | Queue a track or playlist |
+| `!play <search or URL>` | `!p` | Queue a YouTube video, playlist, search result, or compatible yt-dlp URL |
 | `!queue` | — | Show up to 20 queued tracks |
 | `!pause` | — | Pause playback |
 | `!resume` | — | Resume playback |
