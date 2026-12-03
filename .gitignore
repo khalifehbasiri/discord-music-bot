@@ -11,6 +11,9 @@ venv/
 .ruff_cache/
 htmlcov/
 .coverage
+build/
+dist/
+*.egg-info/
 
 .idea/
 .vscode/
